@@ -9,7 +9,7 @@ public class Executer {
         }
 
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Enter your name: ");
+        System.out.print("Enter your name -> ");
         String userName = scanner.nextLine();
         User user = new User(userName);
         MoodTracker moodTracker = new MoodTracker("data/moods.txt");
