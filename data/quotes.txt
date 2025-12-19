@@ -1,0 +1,39 @@
+neutral|You are stronger than you think.
+happy|Take joy in small moments today.
+calm|Breathe in, breathe out — let your shoulders relax.
+empathetic|Your feelings are valid.
+neutral|Small steps lead to big change.
+anxious|This moment will pass — breathe slowly and count to four.
+happy|A little progress each day adds up to big results.
+sad|It's okay to rest; rest is part of recovery.
+calm|Inhale peace, exhale tension.
+motivated|One step forward is still forward.
+anxious|Ground yourself: notice five things you can see.
+happy|You deserve kindness — especially from yourself.
+sad|You are not alone in this feeling.
+neutral|Keep going — consistency is your superpower.
+calm|Focus on your breath for 60 seconds to find calm.
+motivated|Start where you are. Use what you have. Do what you can.
+anxious|Slow, steady breathing helps the mind regain control.
+happy|Celebrate the little wins — they're meaningful.
+sad|Allow your feelings to flow; they're signals, not definitions.
+calm|Stillness can be a source of strength.
+neutral|You are learning and growing with every choice.
+motivated|Small habits compound into remarkable change.
+happy|Let gratitude guide you today — find one good thing.
+anxious|It's okay to feel anxious; name the feeling and let it pass.
+sad|Be gentle with yourself — healing takes time.
+calm|A short walk can change your perspective and mood.
+motivated|Do one thing that your future self will thank you for.
+happy|Share a smile — it might lift someone else too.
+anxious|Remind yourself: you have managed hard things before.
+sad|Reach out — talking helps more than silence.
+neutral|Progress is rarely linear — keep your faith in the process.
+calm|Music and breath together can soothe the nervous system.
+motivated|Focus on what you can control, then take action.
+happy|Be kind to yourself; self-compassion is powerful.
+anxious|Break tasks into tiny steps to make them manageable.
+sad|Find one small comfort — a warm drink or a soft blanket.
+neutral|Each morning is a new opportunity to begin again.
+calm|Notice the rhythm of your breath and let it steady you.
+motivated|You have what it takes to try again.
