@@ -2,7 +2,7 @@
 
 Quick start:
 
-- Build and run the Java web server:
+- Build and running  the Java web server:
 
   javac src/*.java
   java -cp src Executer server
