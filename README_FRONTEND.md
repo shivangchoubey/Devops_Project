@@ -19,3 +19,7 @@ What I added:
 Notes:
 - The server is minimal and uses `com.sun.net.httpserver.HttpServer` which is included in the standard JDK.
 - If you prefer a build tool (Maven/Gradle), we can add it.
+## Testing
+- Manual testing performed on CLI mode
+- REST APIs tested using browser and curl
+- Verified mood persistence and quote retrieval
