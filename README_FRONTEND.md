@@ -19,3 +19,9 @@ What I added:
 Notes:
 - The server is minimal and uses `com.sun.net.httpserver.HttpServer` which is included in the standard JDK.
 - If you prefer a build tool (Maven/Gradle), we can add it.
+
+## Features
+- Mood tracking
+- Motivational quotes
+- Calming breathing exercise
+- Web and CLI support
