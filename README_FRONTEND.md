@@ -17,7 +17,7 @@ What I added:
 - `web/index.html`, `web/app.js` — Tailwind-based UI with quote, mood recording, and a breathing activity.
 
 Notes:
-- The server is minimal and uses `com.sun.net.httpserver.HttpServer` which is included in the standard JDK.
+- The server is minimal and use `com.sun.net.httpserver.HttpServer` which is included in the standard Java development kit.
 - If you prefer a build tool (Maven/Gradle), we can add it.
 
 
