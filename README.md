@@ -8,10 +8,10 @@
 
 ---
 
-## 📘 Course
+## 📘 Devops
 **Version Control Systems**
 
-## 📌 Project Title
+## 📌 Mental Health Simulator
 **Git Bash & GitHub Hands-On Project**
 
 ---
@@ -139,3 +139,4 @@ Merge conflict resolution
 GitHub remote repository management
 
 Writing professional documentation using Markdown
+
